@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://m-clone.com/sitemap.xml
+Sitemap: https://finanoteinfo.nakh8201.workers.dev/sitemap.xml
