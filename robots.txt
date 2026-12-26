@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://finanoteinfo.nakh8201.workers.dev/sitemap.xml
+Sitemap: https://mediinfo.win/sitemap.xml
